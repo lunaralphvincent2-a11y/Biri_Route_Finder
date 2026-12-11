@@ -68,23 +68,26 @@ graph TD
 
 ### 2. ASCII Topology Map (Plain-Text View)
 ```text
-                         [Matangyaron]
-                               |
-                  [Poblacion Public Cemetery]
-                               |
+                                                               [Matangyaron]
+                                                                      |
+                                                         [Poblacion Public Cemetery]
+                                                                      |
  [Palhugan Port]--[Palhugan(Sto. Nino)]--[Bareis]--[Villa Amor]--[Biri Municipal Hall]
                                                                        |
  [St. Vincent Ferrer Parish]--[Biri Municipal Covered Court]--[Biri Poblacion Port]--[Biri Fish Landing (Market)]
                                                                        |
                                                            [Talisay (Brgy. Progress)]
-                                                            /          |                                               [Magasang Trail 1 (Bulod)]   [Magasang Trail 2]   [Princess LJ Hotel & Restaurant]
-                                                \                     /                              |
-                                                   [Magasang Beach]                            [Ahmara's Inn]
-                                                          |                                     /                                                        [Magasang Rock Formations]             [Bel-at Boardwalk]   [Basud]
-                                                                                            |               /                                                                                   [Bel-at Rock Formations]  [Walkbridge   [Walkbridge
-                                                                                                        to Tampipi]   to Cawayan]
-                                                                                                            |             |
-                                                                                                        [Tampipi]     [Cawayan]
+                                                            /          |
+                 [Magasang Trail 1 (Bulod)]   [Magasang Trail 2]   [Princess LJ Hotel & Restaurant]
+                               \                 /                                     |                                                                                                           [Magasang Beach]                                    [Ahmara's Inn]                                                                 
+                                        |                                                 /   \                                                                                                      [Magasang Rock Formations]              [Bel-at Boardwalk]   [Basud]
+                                                                                        |          |                                                                                                                                   [Bel-at Rock Formations]       |
+                                                                                                   |
+                                                                                                /     \                          
+                                                                                       [Walkbridge   [Walkbridge
+                                                                                       to Tampipi]   to Cawayan]
+                                                                                            |             |
+                                                                                       [Tampipi]     [Cawayan]
 ```
 
 ---
